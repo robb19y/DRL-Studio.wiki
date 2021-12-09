@@ -10,4 +10,6 @@ To give a better feedback of what gets synchronized in your project the **Synchr
 
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_sync_report.gif)
 
+### Improved Smart HMI integration with teach pendnat
+
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_hmi_improvement.png)
