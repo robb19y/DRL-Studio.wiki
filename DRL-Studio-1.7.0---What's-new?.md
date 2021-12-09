@@ -7,3 +7,5 @@ To speed up application development we have added the **Instant Sync** feature t
 
 ### Synchronize Report
 To give a better feedback of what gets synchronized in your project the **Synchronize Report** has been added.
+
+![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_sync_report.gif)
