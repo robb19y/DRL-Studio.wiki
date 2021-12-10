@@ -1,7 +1,7 @@
 # New features
 
 ### Instant Sync
-To speed up application development we have added the **Instant Sync** feature to let you synchronize and upload files on the robot without requesting robot control each time. In this way you can run and test programs from the robot teach pendnat and synchronize pyhton script changes with just one click.
+To speed up application development we have added the **Instant Sync** feature to let you synchronize and upload files on the robot without requesting robot control each time. In this way you can run and test programs from the robot teach pendant and synchronize pyhton script changes with just one click.
 
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_instant_sync.gif)
 
@@ -10,8 +10,8 @@ To give a better feedback of what gets synchronized in your project the **Synchr
 
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_sync_report.gif)
 
-### Improved Smart HMI integration with teach pendnat
-Integration between Smart HMI and robot teach pendnat has been improved to be more user friendly.
+### Improved Smart HMI integration with teach pendant
+Integration between Smart HMI and robot teach pendant has been improved to be more user friendly.
 
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_hmi_improvement.png)
 
