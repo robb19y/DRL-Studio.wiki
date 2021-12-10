@@ -36,5 +36,5 @@ Size of UI components can now be arbitrary choosen.
 
 Buttons components can be now linked with DRL commands with several options:
 * When nothing is selected, DRL command will be executed by the UI process thread inside the robot program (default option)
-* When "Execute in main thread" is selected, DRL command is executed inside the robot program main thrad (necessary for motion command)
+* When "Execute in main thread" is selected, DRL command is executed inside the robot program main thread (necessary for motion command)
 * When "Execute in background Task" is selexted, command is dispatched and executed to the Background Task (this is useful if your button action must be always available, even if robot program is stopped)
