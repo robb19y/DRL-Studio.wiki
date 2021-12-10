@@ -28,3 +28,13 @@ Remeber to configure the _Task Operating_ signal both on robot and HMI to correc
 ### Improved Smart HMI Editor
 HMI editor has been improved to let user have a better control on their UI.
 
+https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_hmi_editor.gif
+
+Size of UI components can now be arbitrary choosen.
+
+![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_hmi_button.png)
+
+Buttons components can be now linked with DRL commands with several options:
+* When nothing is selected, DRL command will be executed by the UI process thread inside the robot program (default option)
+* When "Execute in main thread" is selected, DRL command is executed inside the robot program main thrad (necessary for motion command)
+* When "Execute in background Task" is selexted, command is dispatched and executed to the Background Task (this is useful if your button action must be always available, even if robot program is stopped)
