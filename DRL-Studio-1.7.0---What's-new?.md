@@ -28,7 +28,7 @@ Remeber to configure the _Task Operating_ signal both on robot and HMI to correc
 ### Improved Smart HMI Editor
 HMI editor has been improved to let user have a better control on their UI.
 
-https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_hmi_editor.gif
+![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_hmi_editor.gif)
 
 Size of UI components can now be arbitrary choosen.
 
