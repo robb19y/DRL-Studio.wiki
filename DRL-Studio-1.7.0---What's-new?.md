@@ -42,6 +42,7 @@ Buttons components can now be linked with DRL commands with several options:
 ### HMI Speed Boost
 
 HMI speed and refresh time has been improved a lot, now variables and UI components updates without delay even for complex project.
+
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_hmi_boost.gif)
 
 To apply the speed boost just install the new [Hub Firmware Version 1.6.2](https://drive.google.com/file/d/1Q5uYLr4vC2QJuU_glOiupGloLrx1HDx8/view?usp=sharing)
