@@ -22,7 +22,7 @@ A new **Get Pose Component** has been added to the HMI editor, with this compone
 * go to jog screen (if robot program is not running)
 * enable manual mode (if robot is inside collaborative zone)
 
-Also a **Status Bar** has been added to let user know the status of the robot: Safe stop, Servo Of, Emergency, Recovery, Task Running.
+Also a **Status Bar** has been added to let user know the status of the robot: Safe stop, Servo Off, Emergency, Recovery, Task Running.
 Remeber to configure the _Task Operating_ signal both on robot and HMI to correctly show the status of the robot program.
 
 ### Improved Smart HMI Editor
