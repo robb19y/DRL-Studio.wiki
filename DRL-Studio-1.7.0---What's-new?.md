@@ -34,7 +34,14 @@ Size of UI components can now be arbitrary choosen.
 
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_hmi_button.png)
 
-Buttons components can be now linked with DRL commands with several options:
+Buttons components can now be linked with DRL commands with several options:
 * When nothing is selected, DRL command will be executed by the UI process thread inside the robot program (default option)
 * When "Execute in main thread" is selected, DRL command is executed inside the robot program main thread (necessary for motion command)
 * When "Execute in background Task" is selexted, command is dispatched and executed to the Background Task (this is useful if your button action must be always available, even if robot program is stopped)
+
+### HMI Speed Boost
+
+HMI speed and refresh time has been improved a lot, now variables and UI components updates without delay even for complex project.
+![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_hmi_boost.gif)
+
+To apply the speed boost just install the new [Hub Firmware Version 1.6.2](https://drive.google.com/file/d/1Q5uYLr4vC2QJuU_glOiupGloLrx1HDx8/view?usp=sharing)
