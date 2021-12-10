@@ -1,5 +1,7 @@
 # New features
 
+New version of DRL Studio can be downloaded from the [Homberger Hub web site](https://www.homberger-robotica.com/prodotti/homberger-hub/drl-studio/)
+
 ### Instant Sync
 To speed up application development we have added the **Instant Sync** feature to let you synchronize and upload files on the robot without requesting robot control each time. In this way you can run and test programs from the robot teach pendant and synchronize pyhton script changes with just one click.
 
