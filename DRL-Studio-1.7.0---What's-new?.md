@@ -48,6 +48,6 @@ HMI speed and refresh time has been improved a lot, now variables and UI compone
 To apply the speed boost just install the new [Hub Firmware Version 1.6.2](https://drive.google.com/file/d/1Q5uYLr4vC2QJuU_glOiupGloLrx1HDx8/view?usp=sharing)
 
 ### New Aplication Examples
-More comprehensive examples have been added to cover more advanced and real application, i.e. Machine Tending, Palletizing, Sanding, Welding.
+More comprehensive examples have been added to cover advanced and real application, i.e. Machine Tending, Palletizing, Sanding, Welding.
 
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.0/img_app.png)
