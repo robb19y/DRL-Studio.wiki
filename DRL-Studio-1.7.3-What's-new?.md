@@ -16,6 +16,6 @@ PowerUps can now contain multpile python files.
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.3/p3.png)
 
 ### Pip support for Background Task
-Pip can now be used to install new python libraries on the hub, making them available for Backgroound Tasks.
+Pip can now be used to install new python libraries on the hub, making them available for Background Tasks.
 
 ![](https://raw.githubusercontent.com/robb19y/DRL-Studio/main/repository/changelog/1.7.3/p4.gif)
