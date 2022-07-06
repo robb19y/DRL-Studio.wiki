@@ -10,6 +10,6 @@ Just add at the begining of program the SaveTask skill e specify the name you wa
 Then from any other program you can run the saved task with function:
 `sub_program_run("TASK01")`
 
-You can also check the _checkapp_example21_hmi_sub_program.py_ working example to see how to execute sub task from customized HMI:
+You can also check the _checkapp_example21_hmi_sub_program.py_ working example to see how to execute sub task from a customized HMI:
 
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/hmi_sub_task.png?raw=true)
