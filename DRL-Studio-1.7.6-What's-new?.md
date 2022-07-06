@@ -15,7 +15,7 @@ You can also check the _checkapp_example21_hmi_sub_program.py_ working example t
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/hmi_sub_task.png?raw=true)
 
 ### OPCUA Bridge (Background PowerUp 1.1.3)
-With this new release Background PowerUp you can launch an OPCUA server that will make robot data available to other OPCUA nodes.
+With this new release of Background PowerUp you can launch an OPCUA server that will make robot data available to other OPCUA nodes.
 
 Available data are: 
 - Robot Modbus Holding Registers
