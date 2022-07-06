@@ -13,3 +13,20 @@ Then from any other program you can run the saved task with function:
 You can also check the _checkapp_example21_hmi_sub_program.py_ working example to see how to execute sub task from a customized HMI:
 
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/hmi_sub_task.png?raw=true)
+
+### OPCUA Bridge (Background PowerUp 1.1.3)
+With this new release Background PowerUp you can launch an OPCUA server that will make robot data available to other OPCUA nodes.
+
+Available data are: 
+- Robot Modbus Holding Registers
+- Robot Modbus Coils
+- 100 General Purpose String Registers
+- 100 General Purpose Integer Registers
+- 100 General Purpose Float Registers
+- CheckApp functions
+
+To run the OPCUA brdige it takes just one line of code inside a background task:
+`background.OPCUABridge(robot_ip="192.168.1.68", hub_ip="192.168.1.215")`
+
+Then if you connect from an OPCUA client you will get:
+
