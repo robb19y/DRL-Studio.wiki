@@ -31,3 +31,11 @@ To run the OPCUA brdige it takes just one line of code inside a background task:
 Then if you connect from an OPCUA client you will see all available data nodes:
 
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/opcua_client.png?raw=true)
+
+### New Smart HMI Working Examples (CheckApp PowerUp 1.7.3)
+New Working examples showing the usage of customized Smart HMI have been added.
+Also source code of the **Path Recording** demo presented at Automatica 2022 is available
+
+See example: _checkapp_example22_hmi_path_recording.py_
+
+![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/auto.png?raw=true)
