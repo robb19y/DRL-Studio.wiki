@@ -28,5 +28,6 @@ Available data are:
 To run the OPCUA brdige it takes just one line of code inside a background task:
 `background.OPCUABridge(robot_ip="192.168.1.68", hub_ip="192.168.1.215")`
 
-Then if you connect from an OPCUA client you will get:
+Then if you connect from an OPCUA client you will see all available data nodes:
 
+![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/opcua_client.png?raw=true)
