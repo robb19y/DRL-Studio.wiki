@@ -41,6 +41,9 @@ See example: _checkapp_example22_hmi_path_recording.py_
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/auto.png?raw=true)
 
 ### New Hub Firmware Release (1.7.0)
+Finally new firmware release is available!
+This new version is based on last Raspberry OS and support both raspberry 3 and raspberry 4.
+Also more advanced network settings are available to configure the wired network and improve signal of WiFi. 
 
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/firmware.png?raw=tru)
 
