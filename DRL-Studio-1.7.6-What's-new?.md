@@ -47,3 +47,4 @@ Also more advanced network settings are available to configure the wired network
 
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/firmware.png?raw=tru)
 
+You can [Download](https://www.homberger-robotica.com/prodotti/homberger-hub/) the new firmware image from the Homberger Hub website.
