@@ -39,3 +39,8 @@ Also source code of the **Path Recording** demo presented at Automatica 2022 is 
 See example: _checkapp_example22_hmi_path_recording.py_
 
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/auto.png?raw=true)
+
+### New Hub Firmware Release (1.7.0)
+
+![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/firmware.png?raw=tru)
+
