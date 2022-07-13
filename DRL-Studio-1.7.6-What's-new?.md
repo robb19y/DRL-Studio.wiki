@@ -62,6 +62,26 @@ Also more advanced network settings are available to configure the wired network
 
 You can [Download](https://www.homberger-robotica.com/prodotti/homberger-hub/) the new firmware image from the Homberger Hub website.
 
+### Speed Up blended trajectories (Motion Lib PowerUp 1.2.7)
+Standard Doosan blending functions requires to set a fixed radius defined by trial and error for each movement.
+Forget that! With motion lib optimized radius is calculated automatically for each point, showing a cycle time reduction up to 30%.
+
+```python
+import powerup.motion as motion
+
+pa = posx(177.8, 435.7, 122.2, 9.1, 180, 33.2)
+pb = posx(177.8, 435.7, 400, 9.1, 180, 33.2)
+pc = posx(-506.1, 416.0, 400, 83.9, 180, 35.6)
+pd = posx(-646.3, -42.9, 400, 136.6, 180, 45.1)
+pe = posx(-646.3, -42.9, 119.8, 136.5, 180, 45.1)
+
+motion.move_blending([pa, pb, pc, pd, pe], v=300, a=200)
+```
+
+![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/blending.png?raw=true)
+
+[VIDEO](https://www.youtube.com/watch?v=LSURqICKlC8)
+
 ### DRL Studio 1.7.6
 - Added space bar to checkapp Smart HMI
 - Improved network scan function
