@@ -7,7 +7,7 @@ Just add at the begining of program the SaveTask skill e specify the name you wa
 
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/sav_sub_task.png?raw=true)
 
-If you prefer also custome code can be used to save the task instead of the skill:
+If you prefer also custom code can be used to save the task instead of the skill:
 
 ```python
 import powerup.utils as utils
@@ -15,7 +15,10 @@ utils.task_to_sub("TASK01")
 ```
 
 Then from any other program you can run the saved task with function:
-`sub_program_run("TASK01")`
+
+```python
+sub_program_run("TASK01")
+```
 
 You can also check the _checkapp_example21_hmi_sub_program.py_ working example to see how to execute sub task from a customized HMI:
 
@@ -33,7 +36,10 @@ Available data are:
 - CheckApp functions
 
 To run the OPCUA brdige it takes just one line of code inside a background task:
-`background.OPCUABridge(robot_ip="192.168.1.68", hub_ip="192.168.1.215")`
+
+```python
+background.OPCUABridge(robot_ip="192.168.1.68", hub_ip="192.168.1.215")
+```
 
 Then if you connect from an OPCUA client you will see all available data nodes:
 
