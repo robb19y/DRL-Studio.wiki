@@ -7,6 +7,11 @@ Just add at the begining of program the SaveTask skill e specify the name you wa
 
 ![](https://github.com/robb19y/DRL-Studio/blob/main/repository/changelog/1.7.6/sav_sub_task.png?raw=true)
 
+If you prefer also custome code can be used to save the task instead of the skill:
+
+`import powerup.utils as utils
+utils.task_to_sub("TASK01")`
+
 Then from any other program you can run the saved task with function:
 `sub_program_run("TASK01")`
 
